@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Latihan dan evaluasi matematika MathLearn untuk siswa SMA.">
+  <title>MathLearn | Latihan Soal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">π</span><span>MathLearn</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a><a href="materi.html">Materi</a>
+        <a class="active" href="latihan.html">Latihan</a><a href="#hasil">Evaluasi</a>
+        <a href="index.html#tentang">Tentang</a><a href="index.html#bantuan">Bantuan</a>
+      </div>
+      <form class="nav-search" action="materi.html" method="get" role="search">
+        <label class="sr-only" for="siteSearch">Cari materi</label><input id="siteSearch" name="q" type="search" placeholder="Cari materi..."><button type="submit" aria-label="Cari">⌕</button>
+      </form>
+    </nav>
+  </header>
+
+  <main class="container quiz-page">
+    <div class="page-heading"><span class="eyebrow">MATHLEARN / EVALUASI</span><h1>Latihan Soal</h1><p>Kerjakan 10 soal berikut untuk menguji pemahamanmu. Pilih satu jawaban yang paling tepat.</p></div>
+    <div class="quiz-layout">
+      <section class="quiz-main-card" aria-label="Pertanyaan latihan">
+        <div class="quiz-heading-row"><div><span class="quiz-label">LATIHAN MATEMATIKA SMA</span><h2 id="quizTopic">Aljabar</h2></div><span class="score-chip">★ Nilai: <strong id="liveScore">0</strong></span></div>
+        <div class="question-meta"><span id="questionCounter">Soal No. 1 dari 10</span><span class="progress-text" id="progressText">10% selesai</span></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+        <form id="quizForm" novalidate>
+          <fieldset class="question-fieldset">
+            <legend id="questionText">Pertanyaan akan ditampilkan di sini.</legend>
+            <div class="answer-options" id="answerOptions"></div>
+          </fieldset>
+          <p class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite"></p>
+          <div class="quiz-controls">
+            <a class="text-link" href="materi.html">Pelajari materi kembali</a>
+            <button class="button button-primary" id="checkButton" type="submit">Cek Jawaban</button>
+            <button class="button button-primary" id="nextButton" type="button" hidden>Soal Berikutnya →</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="quiz-sidebar">
+        <section class="side-widget timer-widget">
+          <div class="widget-icon">◷</div><div><span>Sisa Waktu</span><strong id="timer">15:00</strong></div>
+        </section>
+        <section class="side-widget question-list-widget">
+          <h2>Daftar Soal</h2><div class="question-number-grid" id="questionNumbers" aria-label="Status soal"></div>
+          <p class="tiny-note">Nomor soal akan terisi setelah jawaban diperiksa. Soal dikerjakan berurutan.</p>
+        </section>
+        <section class="side-widget score-widget" id="hasil">
+          <div class="score-widget-title"><span>🏆</span><strong>Hasil / Nilai</strong></div>
+          <span class="muted-label">Nilai Saat Ini</span><div class="score-display"><strong id="scoreDisplay">0</strong><span>/ 100</span></div>
+          <div class="score-track"><span id="scoreBar"></span></div>
+          <p id="scoreMessage">Selesaikan latihan untuk melihat hasil evaluasi.</p>
+        </section>
+      </aside>
+    </div>
+
+    <section class="result-panel" id="finalResult" hidden>
+      <span class="eyebrow">EVALUASI SELESAI</span><h2>Hasil Latihanmu</h2><div class="final-score" id="finalScore">0 / 100</div>
+      <p id="finalMessage"></p><h3>Pembahasan Jawaban</h3><div id="answerReview" class="answer-review"></div>
+      <div class="result-actions"><button class="button button-primary" id="retryButton" type="button">Ulangi Latihan</button><a class="button button-light" href="materi.html">Kembali ke Materi</a></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">π</span>MathLearn</a><p>© 2026 MathLearn · Belajar Bersama, Raih Masa Depan</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>

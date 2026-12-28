@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MathLearn adalah website pembelajaran matematika untuk siswa SMA.">
+  <title>MathLearn | Beranda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html" aria-label="MathLearn, kembali ke beranda">
+        <span class="brand-mark" aria-hidden="true">π</span><span>MathLearn</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a>
+        <a href="latihan.html#hasil">Evaluasi</a>
+        <a href="index.html#tentang">Tentang</a>
+        <a href="index.html#bantuan">Bantuan</a>
+      </div>
+      <form class="nav-search" action="materi.html" method="get" role="search">
+        <label class="sr-only" for="siteSearch">Cari materi</label>
+        <input id="siteSearch" name="q" type="search" placeholder="Cari materi...">
+        <button type="submit" aria-label="Cari">⌕</button>
+      </form>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home-hero">
+      <div class="container hero-panel">
+        <div class="hero-copy">
+          <span class="eyebrow">WEBSITE PEMBELAJARAN MATEMATIKA SMA</span>
+          <h1>Selamat Datang di <span>MathLearn!</span></h1>
+          <p>Belajar matematika jadi lebih mudah, terarah, dan menyenangkan. Pahami konsep, pelajari contoh, lalu uji pemahamanmu.</p>
+          <a class="button button-primary" href="materi.html">Mulai Belajar <span aria-hidden="true">→</span></a>
+          <p class="hero-note"><span class="status-dot"></span> Materi disusun bertahap untuk belajar mandiri.</p>
+        </div>
+        <div class="hero-illustration" aria-label="Ilustrasi simbol dan perlengkapan matematika">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="board"><span class="board-equation">a² + b² = c²</span><span class="board-caption">Rumus • Konsep • Latihan</span></div>
+          <div class="book book-one"></div><div class="book book-two"></div>
+          <div class="pencil-cup">✎</div><span class="hero-pi">π</span><span class="hero-sigma">∑</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="pilih-materi">
+      <div class="section-title-row">
+        <div>
+          <span class="eyebrow">MULAI DARI SINI</span>
+          <h2>Pilih Materi</h2>
+        </div>
+        <a class="small-link" href="materi.html">Lihat semua materi →</a>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <div class="topic-icon icon-algebra">x²</div><span class="topic-number">MATERI 01</span>
+          <h3>Aljabar</h3><p>Konsep dasar, bentuk aljabar, operasi, dan persamaan.</p>
+          <a class="card-link" href="materi.html#aljabar">Pelajari materi <span>→</span></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon icon-function">f(x)</div><span class="topic-number">MATERI 02</span>
+          <h3>Fungsi</h3><p>Pengertian, domain, kodomain, range, dan nilai fungsi.</p>
+          <a class="card-link" href="materi.html#fungsi">Pelajari materi <span>→</span></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon icon-trig">△</div><span class="topic-number">MATERI 03</span>
+          <h3>Trigonometri</h3><p>Rumus perbandingan trigonometri dan contoh soal.</p>
+          <a class="card-link" href="materi.html#trigonometri">Pelajari materi <span>→</span></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon icon-stats">▥</div><span class="topic-number">MATERI 04</span>
+          <h3>Statistika</h3><p>Data, penyajian, ukuran pemusatan, dan analisis sederhana.</p>
+          <a class="card-link" href="materi.html#statistika">Pelajari materi <span>→</span></a>
+        </article>
+      </div>
+    </section>
+       <h3>Trigonometri</h3><p>Rumus perbandingan trigonometri dan contoh soal.</p>
+          <a class="card-link" href="materi.html#trigonometri">Pelajari materi <span>→</span></a>
+        </article>
+        <article class="topic-card">
+          <div class="topic-icon icon-stats">▥</div><span class="topic-number">MATERI 04</span>
+          <h3>Statistika</h3><p>Data, penyajian, ukuran pemusatan, dan analisis sederhana.</p>
+          <a class="card-link" href="materi.html#statistika">Pelajari materi <span>→</span></a>
+        </article>
+      </div>
+
+    <section class="learning-path">
+      <div class="container path-grid">
+        <div><span class="eyebrow">ALUR BELAJAR</span><h2>Belajar selangkah demi selangkah</h2><p>Ikuti alur MathLearn agar proses belajarmu lebih terarah.</p></div>
+        <ol class="steps">
+          <li><span>01</span><div><strong>Pilih materi</strong><small>Tentukan topik yang ingin dipelajari.</small></div></li>
+          <li><span>02</span><div><strong>Pahami konsep dan contoh</strong><small>Baca penjelasan serta ikuti pembahasannya.</small></div></li>
+          <li><span>03</span><div><strong>Kerjakan latihan</strong><small>Jawab 10 soal untuk menguji pemahaman.</small></div></li>
+          <li><span>04</span><div><strong>Lihat hasil evaluasi</strong><small>Periksa nilai dan pembahasan jawaban.</small></div></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="info-section container" id="tentang">
+      <div class="info-card">
+        <span class="eyebrow">TENTANG MATHLEARN</span><h2>Teman belajar matematika untuk siswa SMA.</h2>
+        <p>MathLearn merupakan website pembelajaran yang dirancang untuk membantu siswa SMA mempelajari matematika secara mandiri melalui penjelasan konsep, rumus penting, contoh soal, latihan, dan evaluasi.</p>
+        <p>Website ini juga dapat dimanfaatkan guru sebagai sumber belajar pendukung dalam kegiatan pembelajaran.</p>
+      </div>
+      <div class="info-card help-card" id="bantuan">
+        <span class="eyebrow">BANTUAN</span><h2>Bagaimana cara menggunakan?</h2>
+        <ol class="help-list">
+          <li>Pilih menu <strong>Materi</strong> untuk membuka empat topik pembelajaran.</li>
+          <li>Tekan tombol <strong>Pelajari</strong> pada topik yang dipilih.</li>
+          <li>Buka menu <strong>Latihan</strong>, lalu jawab seluruh pertanyaan.</li>
+          <li>Tekan <strong>Cek Jawaban</strong> untuk melihat nilai dan pembahasan.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">π</span>MathLearn</a><p>© 2026 MathLearn · Belajar Bersama, Raih Masa Depan</p></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

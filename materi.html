@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materi matematika SMA: Aljabar, Fungsi, Trigonometri, dan Statistika.">
+  <title>MathLearn | Materi Pembelajaran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="index.html"><span class="brand-mark">π</span><span>MathLearn</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Beranda</a><a class="active" href="materi.html">Materi</a>
+        <a href="latihan.html">Latihan</a><a href="latihan.html#hasil">Evaluasi</a>
+        <a href="index.html#tentang">Tentang</a><a href="index.html#bantuan">Bantuan</a>
+      </div>
+      <form class="nav-search" action="materi.html" method="get" role="search">
+        <label class="sr-only" for="siteSearch">Cari materi</label><input id="siteSearch" name="q" type="search" placeholder="Cari materi..."><button type="submit" aria-label="Cari">⌕</button>
+      </form>
+    </nav>
+  </header>
+
+  <main class="materials-layout container">
+    <aside class="materials-sidebar">
+      <h2>▤ Daftar Materi</h2>
+      <a href="#aljabar">Aljabar <span>›</span></a>
+      <a href="#fungsi">Fungsi <span>›</span></a>
+      <a href="#trigonometri">Trigonometri <span>›</span></a>
+      <a href="#statistika">Statistika <span>›</span></a>
+      <div class="sidebar-note"><strong>Tips belajar</strong><p>Baca pengertian, pahami rumus, lalu ikuti contoh penyelesaian sebelum mengerjakan latihan.</p></div>
+    </aside>
+
+    <div class="materials-main">
+      <section class="materials-heading">
+        <div><span class="eyebrow">MATHLEARN / MATERI</span><h1>Materi Pembelajaran</h1><p>Pilih salah satu topik materi yang ingin kamu pelajari.</p></div>
+        <div class="heading-doodle" aria-hidden="true">a² + b² = c²<br><span>▱ ✎</span></div>
+      </section>
+
+      <section class="topic-grid materials-cards" aria-label="Pilihan topik materi">
+        <article class="topic-card horizontal-card"><div class="topic-icon icon-algebra">x²</div><div><h2>Aljabar</h2><p>Mempelajari bentuk aljabar, operasi aljabar, dan persamaan.</p><a class="button button-small" href="#aljabar">Pelajari →</a></div></article>
+        <article class="topic-card horizontal-card"><div class="topic-icon icon-function">f(x)</div><div><h2>Fungsi</h2><p>Mempelajari konsep fungsi, jenis-jenis fungsi, dan penerapannya.</p><a class="button button-small" href="#fungsi">Pelajari →</a></div></article>
+        <article class="topic-card horizontal-card"><div class="topic-icon icon-trig">△</div><div><h2>Trigonometri</h2><p>Mempelajari perbandingan trigonometri, sudut istimewa, dan penerapannya.</p><a class="button button-small" href="#trigonometri">Pelajari →</a></div></article>
+        <article class="topic-card horizontal-card"><div class="topic-icon icon-stats">▥</div><div><h2>Statistika</h2><p>Mempelajari penyajian data, ukuran pemusatan, dan ukuran penyebaran.</p><a class="button button-small" href="#statistika">Pelajari →</a></div></article>
+      </section>
+
+      <section class="lesson-content">
+        <article class="lesson-panel" id="aljabar">
+          <div class="lesson-kicker">MATERI 01 · ALJABAR</div><h2>Aljabar dan Bentuk Aljabar</h2>
+          <p><strong>Pengertian.</strong> Aljabar adalah cabang matematika yang menggunakan huruf atau simbol untuk mewakili bilangan. Huruf yang digunakan disebut variabel. Bentuk aljabar dapat tersusun dari variabel, koefisien, konstanta, dan operasi hitung.</p>
+          <h3>Unsur-unsur bentuk aljabar</h3>
+          <div class="definition-grid">
+            <div><strong>Variabel</strong><span>Simbol/huruf yang mewakili bilangan, misalnya x, y, atau a.</span></div>
+            <div><strong>Koefisien</strong><span>Bilangan pengali variabel. Pada 5x, koefisiennya adalah 5.</span></div>
+            <div><strong>Konstanta</strong><span>Bilangan tetap tanpa variabel. Pada 3x + 7, konstantanya 7.</span></div>
+            <div><strong>Suku</strong><span>Bagian bentuk aljabar yang dipisahkan oleh tanda tambah atau kurang.</span></div>
+          </div>
+          <h3>Operasi bentuk aljabar</h3>
+          <p>Penjumlahan dan pengurangan dilakukan pada suku sejenis, yaitu suku yang memiliki variabel dan pangkat yang sama. Perkalian dilakukan dengan mengalikan koefisien dan variabel sesuai aturan operasi aljabar.</p>
+          <div class="formula-strip">3x + 2x = 5x &nbsp; | &nbsp; 4a − a = 3a &nbsp; | &nbsp; 2(x + 3) = 2x + 6</div>
+          <div class="worked-example"><strong>Contoh soal</strong><p>Sederhanakan 4x + 3x − 5 + 2.</p><p class="solution">Penyelesaian: (4x + 3x) + (−5 + 2) = 7x − 3.</p></div>
+          <div class="lesson-summary"><strong>Rangkuman:</strong> Kenali variabel, koefisien, konstanta, dan suku. Gabungkan hanya suku sejenis saat menjumlahkan atau mengurangkan.</div>
+        </article>
+
+        <article class="lesson-panel" id="fungsi">
+          <div class="lesson-kicker">MATERI 02 · FUNGSI</div><h2>Relasi dan Fungsi</h2>
+          <p><strong>Pengertian.</strong> Relasi adalah hubungan antara anggota suatu himpunan dengan anggota himpunan lain. Fungsi merupakan relasi khusus yang memasangkan setiap anggota domain dengan tepat satu anggota kodomain.</p>
+          <div class="definition-grid">
+            <div><strong>Domain</strong><span>Himpunan semua nilai masukan atau daerah asal.</span></div>
+            <div><strong>Kodomain</strong><span>Himpunan tujuan atau daerah kawan.</span></div>
+            <div><strong>Range</strong><span>Anggota kodomain yang benar-benar memiliki pasangan dari domain.</span></div>
+          </div>
+          <h3>Notasi dan nilai fungsi</h3>
+          <div class="formula-strip">f : A → B &nbsp;&nbsp; dan &nbsp;&nbsp; f(x) = ax + b</div>
+          <p>Notasi f(x) menyatakan nilai fungsi f untuk masukan x. Untuk menentukan nilai fungsi, gantilah x dengan nilai yang diketahui, kemudian hitung sesuai urutan operasi.</p>
+          <div class="worked-example"><strong>Contoh soal</strong><p>Diketahui f(x) = 2x + 3. Tentukan f(4).</p><p class="solution">Penyelesaian: f(4) = 2(4) + 3 = 8 + 3 = 11.</p></div>
+          <div class="lesson-summary"><strong>Rangkuman:</strong> Domain adalah daerah asal, kodomain adalah daerah kawan, dan range adalah hasil pemetaan. Setiap masukan pada fungsi mempunyai tepat satu keluaran.</div>
+        </article>
+
+        <article class="lesson-panel" id="trigonometri">
+          <div class="lesson-kicker">MATERI 03 · TRIGONOMETRI</div><h2>Perbandingan Trigonometri</h2>
+          <p><strong>Pengertian.</strong> Trigonometri mempelajari hubungan antara sudut dan panjang sisi segitiga. Pada segitiga siku-siku, perbandingan trigonometri dasar terdiri atas sinus, cosinus, dan tangen.</p>
+          <div class="triangle-note"><div class="triangle-symbol">△</div><div><strong>Ingat posisi sisi terhadap sudut θ</strong><p>Sisi depan berhadapan dengan sudut θ, sisi samping berada di dekat sudut θ selain sisi miring, sedangkan sisi miring berada di depan sudut siku-siku.</p></div></div>
+          <div class="definition-grid three">
+            <div><strong>Sinus (sin)</strong><span>sin θ = sisi depan / sisi miring</span></div>
+            <div><strong>Cosinus (cos)</strong><span>cos θ = sisi samping / sisi miring</span></div>
+            <div><strong>Tangen (tan)</strong><span>tan θ = sisi depan / sisi samping</span></div>
+          </div>
+          <h3>Nilai sudut istimewa</h3>
+          <div class="table-wrap"><table><thead><tr><th>Sudut</th><th>sin</th><th>cos</th><th>tan</th></tr></thead><tbody><tr><td>0°</td><td>0</td><td>1</td><td>0</td></tr><tr><td>30°</td><td>1/2</td><td>√3/2</td><td>√3/3</td></tr><tr><td>45°</td><td>√2/2</td><td>√2/2</td><td>1</td></tr><tr><td>60°</td><td>√3/2</td><td>1/2</td><td>√3</td></tr><tr><td>90°</td><td>1</td><td>0</td><td>Tidak terdefinisi</td></tr></tbody></table></div>
+          <div class="worked-example"><strong>Contoh soal</strong><p>Sebuah segitiga siku-siku memiliki sisi depan sudut θ = 3 cm dan sisi miring = 6 cm. Tentukan sin θ.</p><p class="solution">Penyelesaian: sin θ = sisi depan / sisi miring = 3/6 = 1/2.</p></div>
+          <div class="lesson-summary"><strong>Rangkuman:</strong> Gunakan SOH-CAH-TOA untuk mengingat rumus sin, cos, dan tan. Tentukan dahulu sisi depan, samping, dan miring terhadap sudut yang ditinjau.</div>
+        </article>
+
+        <article class="lesson-panel" id="statistika">
+          <div class="lesson-kicker">MATERI 04 · STATISTIKA</div><h2>Pengolahan dan Penyajian Data</h2>
+          <p><strong>Pengertian.</strong> Statistika adalah ilmu yang berkaitan dengan pengumpulan, penyajian, pengolahan, analisis, dan penafsiran data. Data dapat disajikan dalam bentuk tabel, diagram, atau ukuran numerik.</p>
+          <h3>Ukuran pemusatan data</h3>
+          <div class="definition-grid">
+            <div><strong>Mean (rata-rata)</strong><span>Jumlah seluruh nilai data dibagi banyaknya data.</span></div>
+            <div><strong>Median (nilai tengah)</strong><span>Nilai tengah setelah data diurutkan. Jika banyak data genap, rata-ratakan dua nilai tengah.</span></div>
+            <div><strong>Modus</strong><span>Nilai yang paling sering muncul dalam suatu kumpulan data.</span></div>
+          </div>
+          <div class="formula-strip">Mean = jumlah seluruh data ÷ banyak data</div>
+          <h3>Langkah mengolah data</h3>
+          <ol class="numbered-list"><li>Kumpulkan data sesuai kebutuhan.</li><li>Urutkan data dari nilai terkecil ke terbesar.</li><li>Tentukan mean, median, atau modus sesuai pertanyaan.</li><li>Tafsirkan hasilnya sesuai konteks data.</li></ol>
+          <div class="worked-example"><strong>Contoh soal</strong><p>Tentukan mean, median, dan modus dari data 2, 4, 4, 6, 9.</p><p class="solution">Mean = (2 + 4 + 4 + 6 + 9) ÷ 5 = 25 ÷ 5 = 5. Median = 4 karena merupakan nilai tengah. Modus = 4 karena paling sering muncul.</p></div>
+          <div class="lesson-summary"><strong>Rangkuman:</strong> Mean menunjukkan rata-rata, median menunjukkan nilai tengah, dan modus menunjukkan nilai yang paling sering muncul.</div>
+        </article>
+         <article class="lesson-panel" id="fungsi">
+          <div class="lesson-kicker">MATERI 02 · FUNGSI</div><h2>Relasi dan Fungsi</h2>
+          <p><strong>Pengertian.</strong> Relasi adalah hubungan antara anggota suatu himpunan dengan anggota himpunan lain. Fungsi merupakan relasi khusus yang memasangkan setiap anggota domain dengan tepat satu anggota kodomain.</p>
+          <div class="definition-grid">
+            <div><strong>Domain</strong><span>Himpunan semua nilai masukan atau daerah asal.</span></div>
+            <div><strong>Kodomain</strong><span>Himpunan tujuan atau daerah kawan.</span></div>
+            <div><strong>Range</strong><span>Anggota kodomain yang benar-benar memiliki pasangan dari domain.</span></div>
+          </div>
+      </section>
+      <div class="next-learning"><div><strong>Sudah memahami materinya?</strong><p>Uji pemahamanmu melalui 10 soal latihan.</p></div><a class="button button-primary" href="latihan.html">Mulai Latihan →</a></div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="index.html"><span class="brand-mark">π</span>MathLearn</a><p>© 2026 MathLearn · Belajar Bersama, Raih Masa Depan</p></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
